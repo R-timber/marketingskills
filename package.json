@@ -1,0 +1,17 @@
+{
+  "name": "add-skill",
+  "version": "1.0.0",
+  "description": "Install AI agent skills from GitHub repositories into .agents/skills/",
+  "bin": {
+    "add-skill": "./bin/add-skill.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["ai", "agent", "skills", "marketing", "claude"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/coreyhaines31/marketingskills"
+  }
+}
